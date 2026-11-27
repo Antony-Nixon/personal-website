@@ -1,40 +1,27 @@
 # Personal Website
 
-A framework-free static portfolio site with an editorial dark-plum and copper visual system.
+A framework-free portfolio direction with an editorial dark-plum and copper visual system.
 
-## Public release status
+## Public release
 
-This repository currently contains documentation only. The deployable website build is staged locally while its public content is reviewed for privacy and intentional disclosure.
+The repository contains a privacy-safe portfolio demo at [public/index.html](public/index.html). It demonstrates the visual language, project storytelling, responsive layout, and public-release boundary without exposing private identity data.
 
-The eventual public package will include only:
+The original production build remains staged locally for review. It is not published because it contains personal contact details, professional identity, location, and private project context.
 
-- sanitized portfolio copy
-- public project descriptions
-- visual assets cleared for publication
-- static HTML, CSS, and JavaScript required to run the site
+## Public-release rules
 
-It will not include private contact details, personal addresses, compensation information, resumes, credentials, unpublished client material, or local handoff archives.
+Any future public build must exclude:
 
-## Intended structure
+- private phone numbers, addresses, and email accounts
+- personal social links unless explicitly approved
+- resumes, credentials, compensation details, and unpublished client material
+- local handoff archives and learning notes
+- assets without clear publication rights
 
-```text
-dist/
-  index.html
-  *.css
-  *.js
-  assets/
-  robots.txt
-  sitemap.xml
-```
+## Preview
 
-## Local preview
-
-When the reviewed `dist/` package is released:
-
-```bash
-python -m http.server 8000 --directory dist
-```
+Serve the public demo from the `public` directory with any static server.
 
 ## Status
 
-Public-release staging in progress.
+Privacy-safe public demo published; production build held for explicit content review.
