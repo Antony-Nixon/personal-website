@@ -1,0 +1,23 @@
+{
+  "name": "Antony Nixon — Personal Portfolio",
+  "short_name": "Antony Nixon",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#141215",
+  "theme_color": "#141215",
+  "description": "A technical portfolio demo exploring automation, product systems, and expressive web experiences.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
